@@ -19,7 +19,7 @@ The whole instrument is a tower 184 mm tall and 88 mm square.
 
 ## Status
 
-Wavie is in development. The **Wavie Beta Kit** is open for pre-order at [reef-metrics.com](https://www.reef-metrics.com/#beta-kit) and is estimated to ship in Q1–Q2 2027, provided the project is fully funded.
+Wavie is in development. The **Wavie Beta Kit** is open for pre-order at [reef-metrics.com](https://www.reef-metrics.com/#beta-kit) and is coming soon. There is no set ship date: Wavie needs funding to finish development, and Beta Kits ship once the project is fully funded.
 
 - The reagent chemistry is in development; formulation has started.
 - Firmware and the app are still being built.

@@ -4,7 +4,7 @@ This is what we are building toward. It is a plan, not a promise: items can chan
 
 ## Beta Kit
 
-Estimated to ship Q1–Q2 2027, provided the project is fully funded.
+Coming soon. There is no set ship date: Wavie needs funding to finish development, and Beta Kits ship once the project is fully funded.
 
 | Area | Planned | State |
 |---|---|---|
