@@ -1,5 +1,9 @@
 # Circuit boards
 
+[![Open in EasyEDA on OSHWLab](https://img.shields.io/badge/OSHWLab-Open%20the%20boards%20in%20EasyEDA-1677FF?style=for-the-badge&logo=easyeda&logoColor=white)](https://oshwlab.com/fatguy1216/wavie-v0-2)
+
+All three boards can also be viewed online, with no install, on the project's [OSHWLab page](https://oshwlab.com/fatguy1216/wavie-v0-2).
+
 Wavie's three circuit boards, as [EasyEDA Pro](https://pro.easyeda.com) projects. Each `.epro` file holds the full project: schematic, board layout and parts. Import it into EasyEDA Pro (free, in the browser at [pro.easyeda.com](https://pro.easyeda.com) or as a desktop app) with **File → Import → EasyEDA Pro**; KiCad can also import `.epro` files.
 
 From the project you can export whatever you need: Gerbers to have a board made, a BOM, pick-and-place files, schematic PDFs or a 3D model.

@@ -1,5 +1,10 @@
 # Wavie
 
+[![View Wavie on OSHWLab](https://img.shields.io/badge/OSHWLab-View%20Wavie%20on%20EasyEDA-1677FF?style=for-the-badge&logo=easyeda&logoColor=white)](https://oshwlab.com/fatguy1216/wavie-v0-2)
+[![EasyEDA Spark 2026](https://img.shields.io/badge/EasyEDA%20Spark-2026%20Entry-FF6A00?style=for-the-badge)](https://oshwlab.com/fatguy1216/wavie-v0-2)
+[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey?style=for-the-badge)](LICENSE)
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/4rHbTdAK5G)
+
 Wavie is an automated water tester for reef aquariums, made by [ReefMetrics](https://www.reef-metrics.com). It measures ten parameters on a schedule and reports them to a phone app.
 
 | By reagent | By probe |
