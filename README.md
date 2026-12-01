@@ -51,6 +51,8 @@ Wavie is built to be opened, understood and repaired by the person who owns it.
 
 Each folder has its own README listing what every file is.
 
+**Downloads:** the [V0.1 design release](https://github.com/reefmetrics/wavie-hardware/releases/tag/v0.1-design) has the printable parts as STL files, a BOM for each board with LCSC part numbers, and the three EasyEDA Pro projects.
+
 ### What you may do
 
 The contents of this repository are licensed under [CC BY-NC-SA 4.0](LICENSE). In short:
