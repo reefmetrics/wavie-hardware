@@ -16,6 +16,8 @@ From the project you can export whatever you need: Gerbers to have a board made,
 
 The light sensor is a ready-made TSL2591 module, so it has no board file here.
 
+Main board V0.1 is the revised design and has not been built yet. The first main board, built and bench-tested in early 2026, was an earlier design; testing it showed what this revision changes.
+
 The [wiki](https://github.com/reefmetrics/wavie-hardware/wiki) explains what is on each board: [Electronics](https://github.com/reefmetrics/wavie-hardware/wiki/Electronics), [Optics](https://github.com/reefmetrics/wavie-hardware/wiki/Optics), [Lighting](https://github.com/reefmetrics/wavie-hardware/wiki/Lighting).
 
 These are pre-release designs and will change before Beta Kits ship. Licensed under [CC BY-NC-SA 4.0](../LICENSE).
