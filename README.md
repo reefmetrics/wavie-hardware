@@ -26,8 +26,10 @@ The whole instrument is a tower 184 mm tall and 88 mm square.
 
 Wavie is in development. The **Wavie Beta Kit** is open for pre-order at [reef-metrics.com](https://www.reef-metrics.com/#beta-kit) and is coming soon. There is no set ship date: Wavie needs funding to finish development, and Beta Kits ship once the project is fully funded.
 
+- The first main board was built and brought up on the bench. Testing showed it needed another revision; the revised board is designed and published here, and will be built once funding allows.
 - The reagent chemistry is in development; formulation has started.
 - Firmware and the app are still being built.
+- We plan to open-source as much of the firmware and the reagent chemistry as possible. Both are still in development, so neither is published yet.
 - See the [roadmap](ROADMAP.md) for what is planned.
 
 ## Open hardware
@@ -57,9 +59,10 @@ The contents of this repository are licensed under [CC BY-NC-SA 4.0](LICENSE). I
 
 This is a non-commercial licence, so Wavie is open hardware in the sense that the designs are published and free to use for yourself. It does not meet the Open Source Hardware Association's definition, which requires that commercial use be allowed.
 
-### What is not open
+### What is not open yet
 
-- **Reagent formulations** are not published today. Reagents for Wavie are made by ReefMetrics and will be offered as a subscription, which is what funds the project. If the project gains traction, we may publish the formulations in future.
+- **Firmware.** It is still in development and not public yet. We plan to open-source as much of it as possible.
+- **Reagent formulations.** The chemistry is still in development and not published yet. We plan to publish as much of it as possible. Reagents for Wavie will still be made by ReefMetrics and offered as a subscription, which is what funds the project.
 - **The names and logo.** "Wavie", "ReefMetrics" and the crescent logo are not covered by the licence. Please do not use them for your own products.
 
 ## Community

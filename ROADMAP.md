@@ -9,7 +9,7 @@ Coming soon. There is no set ship date: Wavie needs funding to finish developmen
 | Area | Planned | State |
 |---|---|---|
 | Enclosure and mechanics | Sealed tower, removable sleeve, modular pump, optics and valve | CAD frozen |
-| Electronics | Main board, LED array, RGB board | In development; board revisions are published in [`pcb/`](pcb) |
+| Electronics | Main board, LED array, RGB board | First main board built and bench-tested; the revised boards are designed and published in [`pcb/`](pcb), and will be built once funding allows |
 | Probes | Continuous pH, ORP, salinity and temperature | In development |
 | Dissolved oxygen | Input built in; probe sold separately at launch | In development |
 | Reagent chemistry | Alkalinity, calcium, magnesium, nitrate, phosphate | Formulation started, in development |
@@ -24,6 +24,8 @@ Coming soon. There is no set ship date: Wavie needs funding to finish developmen
 |---|---|
 | Hardware design files published in this repository | Published October 2026 as pre-release designs; updated as the hardware changes |
 | Replacement parts sold at cost | Planned |
+| Firmware open-sourced | Planned: as much of it as possible, once it is out of development |
+| Reagent chemistry published | Planned: as much of it as possible, once it is out of development |
 | Reagent subscription and the dissolved oxygen probe in the store | Planned for launch |
 | Wavie Dose, a dosing unit driven by Wavie's results | Planned, no release date |
 | Wavie Power, switched power and control for tank equipment | Planned, no release date |
