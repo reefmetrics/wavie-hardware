@@ -29,7 +29,7 @@ Wavie is in development. The **Wavie Beta Kit** is open for pre-order at [reef-m
 - The first main board was built and brought up on the bench. Testing showed it needed another revision; the revised board is designed and published here, and will be built once funding allows.
 - The reagent chemistry is in development; formulation has started.
 - Firmware and the app are still being built.
-- We plan to open-source as much of the firmware as possible, and the reagent formulations will be published. Both are still in development, so neither is published yet.
+- We plan to publish the source of as much of the firmware as possible (under PolyForm Noncommercial 1.0.0), and the reagent formulations will be published. Both are still in development, so neither is published yet.
 - See the [roadmap](ROADMAP.md) for what is planned.
 
 ## Open hardware
@@ -63,7 +63,7 @@ This is a non-commercial licence, so Wavie is open hardware in the sense that th
 
 ### What is not open yet
 
-- **Firmware.** It is still in development and not public yet. We plan to open-source as much of it as possible.
+- **Firmware.** It is still in development and not public yet. We plan to publish the source of as much of it as possible, under PolyForm Noncommercial 1.0.0.
 - **Reagent formulations.** The chemistry is still in development and not published yet. The formulations will be published. No make-your-own guide is planned, since several of the chemicals are hard to source: ReefMetrics will sell ready-made reagents as a subscription, which is what funds the project, but Wavie is not meant to be locked to it.
 - **The names and logo.** "Wavie", "ReefMetrics" and the crescent logo are not covered by the licence. Please do not use them for your own products.
 

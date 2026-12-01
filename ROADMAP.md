@@ -24,7 +24,7 @@ Coming soon. There is no set ship date: Wavie needs funding to finish developmen
 |---|---|
 | Hardware design files published in this repository | Published October 2026 as pre-release designs; updated as the hardware changes |
 | Replacement parts sold at cost | Planned |
-| Firmware open-sourced | Planned: as much of it as possible, once it is out of development |
+| Firmware source published | Planned: as much of it as possible, under PolyForm Noncommercial 1.0.0, once it is out of development |
 | Reagent formulations published | Planned, once the chemistry is out of development |
 | Reagent subscription and the dissolved oxygen probe in the store | Planned for launch |
 | Wavie Dose, a dosing unit driven by Wavie's results | Planned, no release date |
