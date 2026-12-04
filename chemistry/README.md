@@ -1,0 +1,96 @@
+# Reagent chemistry
+
+How Wavie's five reagent tests are designed to work. This page publishes the **methods**: the reactions, the reagent lines, the volumes, the wavelengths and the expected accuracy. The exact formulations (concentrations and recipes) and the manufacturing procedure are kept private while the chemistry is in development; see [Reagents](https://github.com/reefmetrics/wavie-hardware/wiki/Reagents) for the publication policy.
+
+> **Status: design only.** Every figure on this page comes from calculation, not from measurement. None of the reagents has yet been made and run on Wavie. The figures will be replaced with measured results as the [test plan](https://github.com/reefmetrics/wavie-hardware/wiki/Test-plan) is carried out. The open questions are listed in the [design review](REVIEW.md).
+
+## Overview
+
+| Test | Method | Reagent line | Read at | Design range |
+|---|---|---|---|---|
+| Alkalinity | Acid titration to a pH 4.5 mixed-indicator endpoint | L3 | 615 nm, with 880 nm turbidity correction | 6 to 12 dKH |
+| Calcium | EDTA titration at high pH (magnesium precipitated and masked) | L1 | 615 nm, with 880 nm turbidity correction | 350 to 500 ppm |
+| Magnesium | EDTA titration of total hardness at pH 9.8, minus calcium | L2 | 615 nm, with 880 nm turbidity correction | 1,150 to 1,500 ppm |
+| Nitrate | Reduction of nitrate to nitrite, then Griess colour | L4, then L5 | Green LED (low range), 615 nm (high range) | 0 to 30 ppm |
+| Phosphate | Molybdenum blue | L6 (two-part bottle) | 880 nm | 0 to 0.5 ppm |
+
+Six reagent lines serve five tests: magnesium shares the calcium result instead of using its own reagent, and nitrate uses two lines. Each line has its own bottle and valve port. Five bottles ship ready to use; the phosphate bottle is mixed once, by pouring its small activator bottle into the base when it is installed, because its two parts are not stable stored together.
+
+## How each test runs
+
+Every test follows the same pattern on the shared fluid path (see [Fluid path](https://github.com/reefmetrics/wavie-hardware/wiki/Fluid-path)):
+
+1. Flush 0.5 mL of tank sample to waste, to prime the common line.
+2. Meter the sample into the cell.
+3. Flush 0.5 mL of the reagent to waste, to prime the common line with reagent.
+4. Add the reagent: in small steps for a titration, or in one dose for a colour test. The stirrer mixes after each addition.
+5. Read the result with the photometer.
+6. Empty the cell to waste and rinse it twice with 1.0 mL of tank sample.
+
+The tests run in a fixed order, **alkalinity, calcium, magnesium, nitrate, phosphate**. Alkalinity runs first because its titrant is the weakest and the most sensitive to carry-over from the stronger reagents.
+
+### Volumes
+
+| Test | Sample in cell | Reagent in cell | Most in cell | Cell limit |
+|---|---|---|---|---|
+| Alkalinity | 2.10 mL | up to 1.20 mL | 3.30 mL | 3.5 mL |
+| Calcium | 1.85 mL | up to 1.21 mL | 3.06 mL | 3.5 mL |
+| Magnesium (total hardness) | 1.50 mL | up to 1.21 mL | 2.71 mL | 3.5 mL |
+| Nitrate | 1.40 mL | 0.98 mL + 0.98 mL | 3.36 mL | 3.5 mL |
+| Phosphate | 2.40 mL | 1.00 mL | 3.40 mL | 3.5 mL |
+
+Each line uses 1.71 mL per full set of tests, including its priming flush. Because every line uses the same amount, all six bottles run out together and are replaced together.
+
+### Titrations: alkalinity, calcium, magnesium
+
+The pump adds titrant in steps, coarse at first and fine near the endpoint, and the photometer reads the indicator's colour after each step. The endpoint is the **steepest point of the colour change** (the inflection), interpolated between steps. The result is calculated from the volume of titrant at the endpoint, the sample volume and the titrant strength.
+
+- **Alkalinity:** dilute sulfuric acid with a bromocresol green and methyl red indicator, blue to yellow at about pH 4.5. Sulfuric acid is used instead of hydrochloric acid because it does not evaporate from a vented bottle. The result includes borate, as reef test kits do.
+- **Calcium:** EDTA with hydroxynaphthol blue. The titrant carries enough alkali to raise the cell to about pH 12.9, which precipitates magnesium so that only calcium is titrated. The precipitate clouds the cell, so each 615 nm reading is corrected with an 880 nm reading, where the indicator does not absorb but the cloudiness scatters.
+- **Magnesium:** EDTA with Calmagite at pH 9.8 measures calcium plus magnesium (total hardness). Magnesium is total hardness minus the calcium result from the same set of tests.
+
+### Nitrate
+
+Nitrate is reduced to nitrite with **hydrazine**, catalysed by copper, at about pH 10 (line L4). The reduction is run **to completion** over a 20-minute hold, so that the result does not depend on room temperature. Line L5 then adds the Griess reagents (sulfanilamide and NED in dilute phosphoric acid), which turn nitrite into a magenta dye. Low nitrate is read at the green LED, near the dye's peak; high nitrate is read on the dye's weaker shoulder at 615 nm so the reading stays in range.
+
+### Phosphate
+
+Phosphate is measured by the molybdenum blue method: acidic molybdate with ascorbic acid forms a blue complex that absorbs most strongly near 880 nm. The 880 nm reading is taken through the sample **before** the reagent is added and again after 15 minutes of colour development, with the detector settings fixed. The difference is the signal, so the sample's own cloudiness cancels.
+
+## Expected accuracy
+
+These are calculated single-run uncertainties (one standard deviation), assuming a pump dispensing uncertainty of ±0.05 mL and an endpoint uncertainty of ±0.02 mL. The pump has been calibrated on a prototype at about 0.43 µL per step, so the measured figures may be better; they will be confirmed by the test plan.
+
+| Test | At the design centre | At the edge of the range |
+|---|---|---|
+| Alkalinity | ±3.8 % at 8 dKH | ±4.7 % at 6 dKH |
+| Calcium | ±3.6 % at 420 ppm | ±3.9 % at 350 ppm |
+| Magnesium | ±4.7 % | |
+| Nitrate | ±3.0 % | ±3.7 % at the high end |
+| Phosphate | ±1.7 % at 0.5 ppm | ±3.5 % at 0.1 ppm |
+
+**Phosphate at low levels.** Near 0.1 ppm the resolution is about 0.02 ppm, not 0.01 ppm. The phosphate signal there is small enough that drift in the 880 nm LED over the 15-minute development time becomes the largest error. Reaching 0.01 ppm would need a reference channel in the photometer, which Wavie does not have. Above about 0.26 ppm the uncertainty is within ±2 %.
+
+Each reagent batch is calibrated against seawater-matrix standards, so a constant offset in a reagent is removed by calibration. Effects that vary from tank to tank cannot be calibrated out and are included above: strontium in the calcium result, carbonate in the calcium precipitate (corrected using the same set's alkalinity result), and silicate in the phosphate result.
+
+## Waste
+
+All used liquid goes to the waste bottle, never back to the tank. Because the nitrate test uses hydrazine, the waste must be treated before it is poured away. The design provides a dry treatment sachet (sodium percarbonate, sodium carbonate and a sodium molybdate catalyst) that is added to a full waste bottle and left overnight with the cap resting loosely, since the treatment releases carbon dioxide. A hydrazine test strip and a pH strip confirm the treatment before disposal: the hydrazine strip must read negative and the pH must be 8.5 to 9.5.
+
+## Safety
+
+- **Hydrazine** (nitrate line L4) is toxic and a suspected carcinogen. It is present only in dilute solution, but the L4 bottle and untreated waste must be handled as hazardous: wear gloves and eye protection, and keep them away from children and pets.
+- The calcium titrant is strongly alkaline and corrosive to skin and eyes. The alkalinity and phosphate reagents are dilute acids.
+- Safety data sheets will be supplied with the reagents.
+
+## Hardware this depends on
+
+| Requirement | Wavie hardware |
+|---|---|
+| Three LEDs: green, 615 nm, 880 nm | LED array: 530, 615 and 880 nm (see the [design review](REVIEW.md) on the green wavelength) |
+| A detector with a visible and an infrared channel | TSL2591 (broadband channel for green and 615 nm, infrared channel for 880 nm) |
+| Cell of about 10.5 mm path, at most 3.5 mL | Printed cuvette, 10.5 mm square inside |
+| Bidirectional, metered pump | NEMA 11 peristaltic pump |
+| Eight ports: six reagents, sample, waste | Rotary pinch valve |
+| A stirrer | Magnetic stirrer under the cell |
+| Common line of at most 0.10 mL, so that a 0.5 mL flush clears it | To be measured on the V0.2 build |

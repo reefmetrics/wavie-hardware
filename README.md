@@ -27,9 +27,9 @@ The whole instrument is a tower 184 mm tall and 88 mm square.
 Wavie is in development. The **Wavie Beta Kit** is open for pre-order at [reef-metrics.com](https://www.reef-metrics.com/#beta-kit) and is coming soon. There is no set ship date: Wavie needs funding to finish development, and Beta Kits ship once the project is fully funded.
 
 - The first main board (V0.1) was built and brought up on the bench. Testing showed what needed to change, and the revised V0.2 boards are designed and published here. Bare V0.2 boards have been made; they are not yet assembled.
-- The reagent chemistry is in development; formulation has started.
+- The reagent chemistry is designed on paper and not yet bench-tested. The methods, volumes, wavelengths and expected accuracy are published in [`chemistry/`](chemistry), with a [design review](chemistry/REVIEW.md) of what must be resolved before the first batch.
 - Firmware and the app are still being built.
-- We plan to publish the source of as much of the firmware as possible (under PolyForm Noncommercial 1.0.0), and the reagent formulations will be published. Both are still in development, so neither is published yet.
+- We plan to publish the source of as much of the firmware as possible (under PolyForm Noncommercial 1.0.0), and the exact reagent formulations will be published. Both are still in development; the chemistry methods are published now.
 - See the [roadmap](ROADMAP.md) for what is planned.
 
 ## Open hardware
@@ -66,7 +66,7 @@ This is a non-commercial licence, so Wavie is open hardware in the sense that th
 ### What is not open yet
 
 - **Firmware.** It is still in development and not public yet. We plan to publish the source of as much of it as possible, under PolyForm Noncommercial 1.0.0.
-- **Reagent formulations.** The chemistry is still in development and not published yet. The formulations will be published. No make-your-own guide is planned, since several of the chemicals are hard to source: ReefMetrics will sell ready-made reagents as a subscription, which is what funds the project, but Wavie is not meant to be locked to it.
+- **Reagent formulations.** The methods are published in [`chemistry/`](chemistry); the exact formulations will be published once the chemistry has been tested. No make-your-own guide is planned, since several of the chemicals are hard to source: ReefMetrics will sell ready-made reagents as a subscription, which is what funds the project, but Wavie is not meant to be locked to it.
 - **The names and logo.** "Wavie", "ReefMetrics" and the crescent logo are not covered by the licence. Please do not use them for your own products.
 
 ## Community
