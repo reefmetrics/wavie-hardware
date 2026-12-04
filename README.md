@@ -26,7 +26,7 @@ The whole instrument is a tower 184 mm tall and 88 mm square.
 
 Wavie is in development. The **Wavie Beta Kit** is open for pre-order at [reef-metrics.com](https://www.reef-metrics.com/#beta-kit) and is coming soon. There is no set ship date: Wavie needs funding to finish development, and Beta Kits ship once the project is fully funded.
 
-- The first main board was built and brought up on the bench. Testing showed it needed another revision; the revised board is designed and published here, and will be built once funding allows.
+- The first main board (V0.1) was built and brought up on the bench. Testing showed what needed to change, and the revised V0.2 boards are designed and published here. Bare V0.2 boards have been made; they are not yet assembled.
 - The reagent chemistry is in development; formulation has started.
 - Firmware and the app are still being built.
 - We plan to publish the source of as much of the firmware as possible (under PolyForm Noncommercial 1.0.0), and the reagent formulations will be published. Both are still in development, so neither is published yet.
@@ -51,7 +51,7 @@ Wavie is built to be opened, understood and repaired by the person who owns it.
 
 Each folder has its own README listing what every file is.
 
-**Downloads:** the [V0.1 design release](https://github.com/reefmetrics/wavie-hardware/releases/tag/v0.1-design) has the printable parts as STL files, a BOM for each board with LCSC part numbers, Gerber files and PDF schematics for each board, and the three EasyEDA Pro projects.
+**Downloads:** the [V0.2 design release](https://github.com/reefmetrics/wavie-hardware/releases/tag/v0.2-design) has the printable parts as STL files, a BOM for each board with LCSC part numbers, Gerber files and PDF schematics for each board, and the EasyEDA Pro project.
 
 ### What you may do
 

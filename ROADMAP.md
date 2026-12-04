@@ -9,7 +9,7 @@ Coming soon. There is no set ship date: Wavie needs funding to finish developmen
 | Area | Planned | State |
 |---|---|---|
 | Enclosure and mechanics | Splash-resistant tower, removable sleeve, modular pump, optics and valve | Designed and published as pre-release CAD; may still change |
-| Electronics | Main board, LED array, RGB board | First main board built and bench-tested; the revised boards are designed and published in [`pcb/`](pcb), and will be built once funding allows |
+| Electronics | Main board, LED array, RGB board | First main board (V0.1) built and bench-tested; the V0.2 boards are designed and published in [`pcb/`](pcb), and bare boards have been made but not yet assembled |
 | Probes | Continuous pH, ORP, salinity and temperature | In development |
 | Dissolved oxygen | Input built in; probe sold separately at launch | In development |
 | Reagent chemistry | Alkalinity, calcium, magnesium, nitrate, phosphate | Formulation started, in development |
