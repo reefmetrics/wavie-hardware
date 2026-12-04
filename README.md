@@ -6,7 +6,7 @@
 [![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/4rHbTdAK5G)
 [![YouTube: Introducing Wavie](https://img.shields.io/badge/YouTube-Introducing%20Wavie-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/ifv6hqerLiE)
 
-Wavie is an automated water tester for reef aquariums, made by [ReefMetrics](https://www.reef-metrics.com). It measures ten parameters on a schedule and reports them to a phone app.
+Wavie is an automated water tester for reef aquariums, made by [ReefMetrics](https://www.reef-metrics.com). It is designed to measure ten parameters on a schedule and report them to a phone app.
 
 [![Watch: Introducing Wavie](https://img.youtube.com/vi/ifv6hqerLiE/maxresdefault.jpg)](https://youtu.be/ifv6hqerLiE)
 
@@ -39,7 +39,7 @@ Wavie is built to be opened, understood and repaired by the person who owns it.
 **Independent by design.** Wavie is structured to operate independently and to be run and maintained by its owner. ReefMetrics will offer server support, reagents, maintenance and replacement parts, but the device is not meant to depend on any of them.
 
 - **This repository** holds the hardware design files: the mechanical CAD and the circuit boards. They are pre-release designs and will change before Beta Kits ship.
-- **[The wiki](../../wiki)** explains how each part of Wavie works.
+- **[The wiki](../../wiki)** explains how each part of Wavie works, with the [design calculations](../../wiki/Design-calculations), a [safety analysis](../../wiki/Safety-analysis) and the [test plan](../../wiki/Test-plan).
 - **Replacement parts** will be sold at cost.
 
 ### What's in this repository
