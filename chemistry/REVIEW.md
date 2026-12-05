@@ -53,10 +53,16 @@ These were found while resolving findings 1 to 3.
 | 12 | **The hydrazine safety review was written for an earlier formulation.** | High | Approval withdrawn in the documents; the review must be repeated before any batch is made |
 | 13 | **Figure mismatches** between the design, the chemical BOM and the manufacturing guide. | Medium | Corrected; the BOM is now generated from one data set |
 | 14 | **Flush order.** On the single shared path, a reagent flush made after the sample is in the cell would land in the sample. | High | Resolved on paper by reordering each test, with the same volumes |
-| 15 | **Bottle size against in-use life.** 82 sets within 28 days means about three sets a day; at one a day, much of each bottle is discarded. | Low | The owner decides the default schedule, or a smaller fill for low-frequency users |
+| 15 | **Bottle size against in-use life.** 82 sets within 28 days means about three sets a day; at one a day, much of each bottle is discarded. | Low | **Resolved.** The firmware enforces a minimum of three full sets a day (one every 8 hours) while reagents are installed, so 82 sets take about 27 days, inside the 28-day in-use life. More frequent testing is allowed. The 28-day limit still applies if testing is paused. The 28-day stability of each reagent is still to be measured on the bench |
 | 16 | **Calibration uncertainty** was not in the error budgets. Counted in, phosphate is about ±2.6 % at 0.5 ppm, above its ±2 % target; the other tests stay within target. | Medium | The owner decides: restate the target, add a second phosphate calibration point, or average the calibration across reagent lots |
 
 A step-by-step first bench protocol, with equipment, pass marks and data sheets, has been written for findings 4, 5 and 9 and for the first alkalinity test.
+
+## Fit with the V0.2 hardware (December 2026)
+
+Each requirement of the chemistry was checked against the published V0.2 hardware: cell volume, valve ports, pump resolution and direction, the three LEDs and the detector channels, mixing, optical path, waste handling, test duration and tank water use. All are met on paper. The hardware changes needed are small: the green LED part on the next LED array (same package family), a tap on the sample line for calibration, and a 5 L waste bottle. No change to the main board, valve, pump, cell or enclosure is needed.
+
+Three hardware properties are still unmeasured: the common-line volume (finding 4), the pump repeatability (finding 5), and how the printed manifold and cell resins hold up in the reagents over 28 days, which needs a soak test. If any of them falls short, the fix is in the chemistry, the firmware or the print material, not a redesign.
 
 ## What has not been tested
 

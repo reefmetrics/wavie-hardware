@@ -39,7 +39,7 @@ The tests run in a fixed order, **alkalinity, calcium, magnesium, nitrate, phosp
 | Nitrate | 1.40 mL | 0.98 mL + 0.98 mL | 3.36 mL | 3.5 mL |
 | Phosphate | 2.40 mL | 1.00 mL | 3.40 mL | 3.5 mL |
 
-Each line uses 1.71 mL per full set of tests, including its priming flush. Because every line uses the same amount, all six bottles run out together and are replaced together. With the Beta Kit's 150 mL bottles, a refill is rated for 82 full sets of tests, after the calibration runs and a small reserve; the bottles are replaced after 82 sets or 28 days, whichever comes first.
+Each line uses 1.71 mL per full set of tests, including its priming flush. Because every line uses the same amount, all six bottles run out together and are replaced together. With the Beta Kit's 150 mL bottles, a refill is rated for 82 full sets of tests, after the calibration runs and a small reserve; the bottles are replaced after 82 sets or 28 days, whichever comes first. So that each refill is used up within its 28-day in-use life, Wavie runs **at least three full sets of tests a day** (one every 8 hours) while reagents are installed; 82 sets then take about 27 days. Owners can test more often, which shortens the time between refills.
 
 ### Titrations: alkalinity, calcium, magnesium
 
