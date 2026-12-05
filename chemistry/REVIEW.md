@@ -32,7 +32,7 @@ Updated December 2026. "Resolved on paper" means calculated and written into the
 
 | # | Status |
 |---|---|
-| 1 | **Analysed; part choice open.** The fitted 525 nm part costs about 8 % of low-range nitrate sensitivity, which changes the nitrate uncertainty by a few hundredths of a percent, so it is immaterial. The next LED array revision needs a current-production part, because the fitted one is marked not for new design. A replacement has been short-listed. Its footprint and driver headroom are still to be checked |
+| 1 | **Resolved on paper.** No 0603 LED peaks at 540 nm, and the chemistry does not need one: calibration accounts for the LED's exact wavelength. The next LED array uses the OSRAM LT Q99G.01, a current-production part, ordered in wavelength group 5 (535–540 nm dominant, peak about 525–530 nm from the datasheet). That keeps about 93 % of the sensitivity of an ideal 540 nm LED; binning keeps units consistent with each other. Still to check: footprint, driver headroom, and the availability of group 5 reels. The LED is described as "green", not "540 nm" |
 | 2 | **Resolved on paper.** The design is now sized for 150 mL bottles: 82 full sets of tests per refill, with the calibration runs and a reserve. Bottles are replaced after 82 sets or 28 days |
 | 3 | **Resolved on paper.** Just under 3 L of waste per refill cycle. A 5 L waste bottle is recommended, and the firmware treats the bottle as full at 3 L. The treatment sachet has been re-sized, with a half-size sachet for a part-full bottle |
 | 4 | **Bench protocol written; needs the bench.** Measures the common-line volume, the dead volume and the carry-over into alkalinity |
