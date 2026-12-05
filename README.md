@@ -40,6 +40,7 @@ Wavie is built to be opened, understood and repaired by the person who owns it.
 
 - **This repository** holds the hardware design files: the mechanical CAD and the circuit boards. They are pre-release designs and will change before Beta Kits ship.
 - **[The wiki](../../wiki)** explains how each part of Wavie works, with the [design calculations](../../wiki/Design-calculations), a [safety analysis](../../wiki/Safety-analysis) and the [test plan](../../wiki/Test-plan).
+- **[Uses beyond the home tank](../../wiki/Uses-beyond-the-home-tank)** sets out how Wavie could help coral nurseries, coral farms, research and teaching, and what must happen first.
 - **Replacement parts** will be sold at cost.
 
 ### What's in this repository
