@@ -11,7 +11,7 @@ How Wavie's five reagent tests are designed to work. This page publishes the **m
 | Alkalinity | Acid titration to a pH 4.5 mixed-indicator endpoint | L3 | 615 nm, with 880 nm turbidity correction | 6 to 12 dKH |
 | Calcium | EDTA titration at high pH (magnesium precipitated and masked) | L1 | 615 nm, with 880 nm turbidity correction | 350 to 500 ppm |
 | Magnesium | EDTA titration of total hardness at pH 9.8, minus calcium | L2 | 615 nm, with 880 nm turbidity correction | 1,150 to 1,500 ppm |
-| Nitrate | Reduction of nitrate to nitrite, then Griess colour | L4, then L5 | Green LED (low range), 615 nm (high range) | 0 to 30 ppm |
+| Nitrate | Reduction of nitrate to nitrite, then Griess colour | L4, then L5 | 540 nm (low range), 615 nm (high range) | 0 to 30 ppm |
 | Phosphate | Molybdenum blue | L6 (two-part bottle) | 880 nm | 0 to 0.5 ppm |
 
 Six reagent lines serve five tests: magnesium shares the calcium result instead of using its own reagent, and nitrate uses two lines. Each line has its own bottle and valve port. Five bottles ship ready to use; the phosphate bottle is mixed once, by pouring its small activator bottle into the base when it is installed, because its two parts are not stable stored together.
@@ -51,7 +51,7 @@ The pump adds titrant in steps, coarse at first and fine near the endpoint, and 
 
 ### Nitrate
 
-Nitrate is reduced to nitrite with **hydrazine**, catalysed by copper, at about pH 10 (line L4). The reduction is run **to completion** over a 20-minute hold, so that the result does not depend on room temperature. Line L5 then adds the Griess reagents (sulfanilamide and NED in dilute phosphoric acid), which turn nitrite into a magenta dye. Low nitrate is read at the green LED, near the dye's peak; high nitrate is read on the dye's weaker shoulder at 615 nm so the reading stays in range.
+Nitrate is reduced to nitrite with **hydrazine**, catalysed by copper, at about pH 10 (line L4). The reduction is run **to completion** over a 20-minute hold, so that the result does not depend on room temperature. Line L5 then adds the Griess reagents (sulfanilamide and NED in dilute phosphoric acid), which turn nitrite into a magenta dye. Low nitrate is read at the 540 nm green LED, near the dye's peak; high nitrate is read on the dye's weaker shoulder at 615 nm so the reading stays in range.
 
 ### Phosphate
 
@@ -87,7 +87,7 @@ All used liquid goes to the waste bottle, never back to the tank. Because the ni
 
 | Requirement | Wavie hardware |
 |---|---|
-| Three LEDs: green, 615 nm, 880 nm | LED array: 530, 615 and 880 nm (see the [design review](REVIEW.md) on the green wavelength) |
+| Three LEDs: 540 nm, 615 nm, 880 nm | LED array: 540, 615 and 880 nm. The green LED in the current BOM is 530 nm and is to be replaced (see the [design review](REVIEW.md)) |
 | A detector with a visible and an infrared channel | TSL2591 (broadband channel for green and 615 nm, infrared channel for 880 nm) |
 | Cell of about 10.5 mm path, at most 3.5 mL | Printed cuvette, 10.5 mm square inside |
 | Bidirectional, metered pump | NEMA 11 peristaltic pump |
