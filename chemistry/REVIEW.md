@@ -1,6 +1,6 @@
 # Reagent chemistry: design review
 
-**Date:** December 2026
+**Date:** December 2026 (status updated December 2026)
 **Reviewed:** the reagent chemistry design of July 2026 (methods summarised in [README.md](README.md); formulations held privately)
 **Against:** the V0.2 hardware as published in this repository and the [wiki](https://github.com/reefmetrics/wavie-hardware/wiki)
 
@@ -25,6 +25,38 @@ Five findings need action before the first reagent batch. Two are mismatches wit
 | 7 | **Calibration standards.** The design calls for calibration against seawater-matrix standards at every refill (3.0 mL per line). Wavie's eight valve ports are all assigned (six reagents, sample, waste), so standards must be presented through the sample line. | Low | Define the calibration procedure: how the standard is presented on the sample line, the volume needed, and how the firmware guides the user. |
 | 8 | **Optical path.** The design uses a 10.6 mm path; the published cuvette is 10.5 mm inside. | Low | No change to the chemistry: calibration absorbs a 1 % path difference. Use 10.5 mm in documentation. |
 | 9 | **Time per set of tests.** The nitrate reduction holds for 20 minutes and phosphate develops for 15 minutes, on top of three titrations and the rinses. The full set will take on the order of an hour. | Low | Measure the duration on the V0.2 build and set the default schedule from it. |
+
+## Status of the findings
+
+Updated December 2026. "Resolved on paper" means calculated and written into the private design documents, not measured. No reagent has been made yet.
+
+| # | Status |
+|---|---|
+| 1 | **Analysed; part choice open.** The fitted 525 nm part costs about 8 % of low-range nitrate sensitivity, which changes the nitrate uncertainty by a few hundredths of a percent, so it is immaterial. The next LED array revision needs a current-production part, because the fitted one is marked not for new design. A replacement has been short-listed. Its footprint and driver headroom are still to be checked |
+| 2 | **Resolved on paper.** The design is now sized for 150 mL bottles: 82 full sets of tests per refill, with the calibration runs and a reserve. Bottles are replaced after 82 sets or 28 days |
+| 3 | **Resolved on paper.** Just under 3 L of waste per refill cycle. A 5 L waste bottle is recommended, and the firmware treats the bottle as full at 3 L. The treatment sachet has been re-sized, with a half-size sachet for a part-full bottle |
+| 4 | **Bench protocol written; needs the bench.** Measures the common-line volume, the dead volume and the carry-over into alkalinity |
+| 5 | **Bench protocol written; needs the bench.** Pump repeatability at each sample volume and at titration step size; the error budgets are then recalculated from the measured figure |
+| 6 | **Options compared; the decision is the owner's.** The recommendation is to keep hydrazine for the first bench work, but not to sell it until it passes four checks: complete reduction at 18 and 30 °C, bottle stability, the waste-treatment test, and the regulatory work (a repeated safety review, safety data sheets and labels, a California Proposition 65 assessment, shipping classification). No non-hydrazine route that uses only dissolved reagents fits the hardware as it stands. The best alternative, vanadium(III), needs a heated cell or a hold of many hours |
+| 7 | **Resolved on paper.** Two seawater standards are drawn through the sample line using a tap fitted near the tower. Every line runs two calibration tests at each refill, which keeps all six bottles in step |
+| 8 | **Resolved.** 10.5 mm is used throughout |
+| 9 | **Calculated at about 93 minutes per full set; bench protocol written** |
+
+## Further findings (December 2026)
+
+These were found while resolving findings 1 to 3.
+
+| # | Finding | Severity | Status |
+|---|---|---|---|
+| 10 | **Nitrate reagent pH.** As first written, the acid carried by the hydrazine salt would have pulled the nitrate reduction reagent well below its working pH. | High | Corrected on paper by adding alkali to the formulation. Bottle stability must now be measured |
+| 11 | **Stale phosphate base figures** in one table of the design. | Medium | Corrected |
+| 12 | **The hydrazine safety review was written for an earlier formulation.** | High | Approval withdrawn in the documents; the review must be repeated before any batch is made |
+| 13 | **Figure mismatches** between the design, the chemical BOM and the manufacturing guide. | Medium | Corrected; the BOM is now generated from one data set |
+| 14 | **Flush order.** On the single shared path, a reagent flush made after the sample is in the cell would land in the sample. | High | Resolved on paper by reordering each test, with the same volumes |
+| 15 | **Bottle size against in-use life.** 82 sets within 28 days means about three sets a day; at one a day, much of each bottle is discarded. | Low | The owner decides the default schedule, or a smaller fill for low-frequency users |
+| 16 | **Calibration uncertainty** was not in the error budgets. Counted in, phosphate is about ±2.6 % at 0.5 ppm, above its ±2 % target; the other tests stay within target. | Medium | The owner decides: restate the target, add a second phosphate calibration point, or average the calibration across reagent lots |
+
+A step-by-step first bench protocol, with equipment, pass marks and data sheets, has been written for findings 4, 5 and 9 and for the first alkalinity test.
 
 ## What has not been tested
 

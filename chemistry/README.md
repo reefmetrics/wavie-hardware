@@ -39,7 +39,7 @@ The tests run in a fixed order, **alkalinity, calcium, magnesium, nitrate, phosp
 | Nitrate | 1.40 mL | 0.98 mL + 0.98 mL | 3.36 mL | 3.5 mL |
 | Phosphate | 2.40 mL | 1.00 mL | 3.40 mL | 3.5 mL |
 
-Each line uses 1.71 mL per full set of tests, including its priming flush. Because every line uses the same amount, all six bottles run out together and are replaced together.
+Each line uses 1.71 mL per full set of tests, including its priming flush. Because every line uses the same amount, all six bottles run out together and are replaced together. With the Beta Kit's 150 mL bottles, a refill is rated for 82 full sets of tests, after the calibration runs and a small reserve; the bottles are replaced after 82 sets or 28 days, whichever comes first.
 
 ### Titrations: alkalinity, calcium, magnesium
 
@@ -69,13 +69,15 @@ These are calculated single-run uncertainties (one standard deviation), assuming
 | Nitrate | ±3.0 % | ±3.7 % at the high end |
 | Phosphate | ±1.7 % at 0.5 ppm | ±3.5 % at 0.1 ppm |
 
+The figures above leave out the calibration's own uncertainty, which stays in every result until the next refill. Counted in, the calculated combined figures are about ±4.7 % for alkalinity, ±4.4 % for calcium, ±5.8 % for magnesium, ±4.3 % for nitrate and ±2.6 % for phosphate at 0.5 ppm. Phosphate is then above its ±2 % target; how to close that gap is an open decision in the [design review](REVIEW.md).
+
 **Phosphate at low levels.** Near 0.1 ppm the resolution is about 0.02 ppm, not 0.01 ppm. The phosphate signal there is small enough that drift in the 880 nm LED over the 15-minute development time becomes the largest error. Reaching 0.01 ppm would need a reference channel in the photometer, which Wavie does not have. Above about 0.26 ppm the uncertainty is within ±2 %.
 
-Each reagent batch is calibrated against seawater-matrix standards, so a constant offset in a reagent is removed by calibration. Effects that vary from tank to tank cannot be calibrated out and are included above: strontium in the calcium result, carbonate in the calcium precipitate (corrected using the same set's alkalinity result), and silicate in the phosphate result.
+Calibration runs at every refill: two supplied seawater standards are drawn through the sample line, using a tap fitted to the sample tube near the tower. Each line runs two calibration tests, so a constant offset in a reagent is removed by calibration. Effects that vary from tank to tank cannot be calibrated out and are included above: strontium in the calcium result, carbonate in the calcium precipitate (corrected using the same set's alkalinity result), and silicate in the phosphate result.
 
 ## Waste
 
-All used liquid goes to the waste bottle, never back to the tank. Because the nitrate test uses hydrazine, the waste must be treated before it is poured away. The design provides a dry treatment sachet (sodium percarbonate, sodium carbonate and a sodium molybdate catalyst) that is added to a full waste bottle and left overnight with the cap resting loosely, since the treatment releases carbon dioxide. A hydrazine test strip and a pH strip confirm the treatment before disposal: the hydrazine strip must read negative and the pH must be 8.5 to 9.5.
+All used liquid goes to the waste bottle, never back to the tank. Because the nitrate test uses hydrazine, the waste must be treated before it is poured away. A refill cycle produces just under 3 L of waste, including the cell rinses, so a 5 L waste bottle is recommended, and the firmware treats the bottle as full at 3 L. The design provides a dry treatment sachet (sodium percarbonate, sodium carbonate and a sodium molybdate catalyst), with a half-size sachet for disposing of a part-full bottle. It is added in portions and left overnight with the cap resting loosely, since the treatment releases carbon dioxide. A hydrazine test strip and a pH strip confirm the treatment before disposal: the hydrazine strip must read negative and the pH must be 8.5 to 9.5.
 
 ## Safety
 
